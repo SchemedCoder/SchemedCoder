@@ -6,11 +6,15 @@ I build data pipelines, cloud solutions and AI applications.
 
 ## 🏆 Achievements
 
-<img src="./ai-skill-fest-badge.png" width="150">
+<p align="center">
 
-My Credly Badge:
+<a href="https://www.credly.com/badges/b43465fb-a121-4399-b52f-49f74900686e/public_url">
 
-https://www.credly.com/badges/b43465fb-a121-4399-b52f-49f74900686e/public_url
+<img src="https://images.credly.com/size/150x150/images/b43465fb-a121-4399-b52f-49f74900686e.png">
+
+</a>
+
+</p>
 
 
 ## 🤖 AI & Data Skills
