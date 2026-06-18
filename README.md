@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋 I'm Navin Tigga
 
-<!--
-**SchemedCoder/SchemedCoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Engineer | AI Enthusiast
 
-Here are some ideas to get you started:
+I build data pipelines, cloud solutions and AI applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 Achievements
+
+### AI Skill Fest Badge
+
+My Credly Badge:
+
+https://www.credly.com/badges/b43465fb-a121-4399-b52f-49f74900686e/public_url
+
+
+## 🛠 Skills
+
+Python  
+SQL  
+PySpark  
+Azure / AWS  
+Microsoft Fabric 
+Databricks / Snowflake  
+Kafka  
+Snowflake  
+GitHub
+Airflow
+
+
+## Connect With Me
+
+LinkedIn:
+[YOUR_LINK](https://www.linkedin.com/in/navintigga/)
