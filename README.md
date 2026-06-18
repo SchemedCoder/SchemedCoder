@@ -6,7 +6,7 @@ I build data pipelines, cloud solutions and AI applications.
 
 ## 🏆 Achievements
 
-### AI Skill Fest Badge
+<img src="./ai-skill-fest-badge.png" width="150">
 
 My Credly Badge:
 
