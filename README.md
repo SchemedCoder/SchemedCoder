@@ -13,21 +13,39 @@ My Credly Badge:
 https://www.credly.com/badges/b43465fb-a121-4399-b52f-49f74900686e/public_url
 
 
-## 🛠 Skills
+## 🤖 AI & Data Skills
 
-Python  
-SQL  
-PySpark  
-Azure / AWS  
-Microsoft Fabric 
-Databricks / Snowflake  
-Kafka  
-Snowflake  
-GitHub
-Airflow
+### AI Skills
+- Microsoft Foundry integration
+- Generative AI (GenAI)
+- Prompt Engineering and building context
+- AI Agents
+- RAG (Retrieval Augmented Generation)
+- Large Language Models (LLMs)
+- AI Automation Workflows
+- AI Copilots
+- Responsible AI Concepts
 
+### Data Engineering Skills
+- Python
+- SQL
+- PySpark
+- Apache Kafka
+- Snowflake
+- Microsoft Fabric
+- Azure Data Engineering
+- Databricks
+- Delta Lake
+- Data Lakehouse Architecture
+
+### Tools
+- GitHub
+- Docker
+- VS Code
+- Jupyter Notebook
+- REST APIs
 
 ## Connect With Me
 
 LinkedIn:
-[YOUR_LINK](https://www.linkedin.com/in/navintigga/)
+(https://www.linkedin.com/in/navintigga/)
