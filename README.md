@@ -13,6 +13,7 @@ I design and ship production **MLOps pipelines**, **Agentic AI / RAG systems**, 
 
 | Area | Project | Stack & Highlights |
 | :--- | :--- | :--- |
+| **Forward-Deployed AI & MLOps** | [**forward-deployed-copilot**](https://github.com/SchemedCoder/forward-deployed-copilot) | Live FastAPI + `scikit-learn` ML experiment telemetry (Plotly ROC/feature charts), TF-IDF Career & Tech RAG Copilot, market movers, daily engineering hub, & access workflow ([Live Dashboard](https://forward-deployed-copilot-uyob4gb3za-de.a.run.app)) |
 | **MLOps & Feature Engineering** | [**market-mlops-phase1**](https://github.com/SchemedCoder/market-mlops-phase1) | DuckDB 2.0+ SQL feature engineering on Parquet candles, PostgreSQL 16 (`pgvector`), MLflow 3.18+ tracking/registry, Docker Compose, GitHub Actions CI & scheduled retraining |
 | **GenAI & Agentic AI** | [**skillforge-ai**](https://github.com/SchemedCoder/skillforge-ai) | Full-stack Bronze → Silver → Gold medallion pipeline, BM25 RAG, 4-agent orchestrator, BFSI risk Model Lab (ROC-AUC/F1), OpenAI / Azure OpenAI / Bedrock switching |
 | **Cloud Microservice & CI/CD** | [**Boston**](https://github.com/SchemedCoder/Boston) | FastAPI data validation API (`/v1/validate`, health probes), Docker parity, Azure Container Apps, Azure Key Vault, Entra ID Managed Identities, passwordless GitHub Actions OIDC |
